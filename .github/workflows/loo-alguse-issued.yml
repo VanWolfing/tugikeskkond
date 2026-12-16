@@ -209,4 +209,55 @@ jobs:
 
           ## Valmiskriteerium
 
-          Üks tee abilises
+          Üks tee abilises on algusest lõpuni läbitav.
+          EOF
+          )"
+
+          gh issue create --repo "$REPO" \
+            --title "Sprint 3: testimine" \
+            --label "testimine" \
+            --body "$(cat <<'EOF'
+          ## Kirjeldus
+
+          Kontrollige lahendust ise ja laske seda proovida vähemalt viiel kasutajal.
+
+          ## Miks see on vajalik?
+
+          Testimine näitab vigu ja kohti, kus kasutaja takerdub.
+
+          ## Tegevused
+
+          - [ ] kirjutage testjuhtumid oma loo põhjal
+          - [ ] koguge tagasiside ilma isikuandmeteta
+          - [ ] otsustage, mida te muudate ja miks
+
+          ## Valmiskriteerium
+
+          Testide tulemused, tagasiside ja otsused on kirjas.
+          EOF
+          )"
+
+          gh issue create --repo "$REPO" \
+            --title "Sprint 4: viimistlemine ja kaitsmine" \
+            --label "dokumentatsioon" \
+            --body "$(cat <<'EOF'
+          ## Kirjeldus
+
+          Parandage olulisemad vead, lõpetage uurimistöö tekst ja valmistuge kaitsmiseks.
+
+          ## Miks see on vajalik?
+
+          Kaitsmisel näitate, mida te teada saite, mida lõite ja mida õppisite.
+
+          ## Tegevused
+
+          - [ ] parandage testimisel leitud olulisemad vead
+          - [ ] lõpetage uurimistöö tekst ja kasutusjuhend
+          - [ ] kirjutage igaüks oma panusest ja tehisaru kasutamisest
+          - [ ] harjutage kaitsmist koos
+
+          ## Valmiskriteerium
+
+          Töö on esitatud ja iga liige oskab oma osa selgitada.
+          EOF
+          )"
