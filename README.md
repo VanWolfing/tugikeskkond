@@ -1,120 +1,58 @@
-# Digiloovtöö mall
+# HEV lapsevanema tugikeskkond
 
-See repositoorium on GitHubi mall digiloovtöö jaoks.  
-Malli eesmärk on anda õpilastele ja juhendajatele kohe kasutatav tööruum, kus on olemas:
-- projekti põhidokumendid,
-- juhendid,
-- issue mallid,
-- töö planeerimise ja kokkuvõtete failid.
+Digiloovtöö, mille tulemus on veebipõhise tugikeskkonna prototüüp haridusliku erivajadusega (HEV) lapse vanemale. Keskkond koondab info, koolitused ja teiste vanemate kogemused ühte kohta.
 
-## Milleks see mall on?
+**[Ava prototüüp](https://loovnoor.ee/HEVtugikeskkond/)** · [Projekti kirjeldus](WIKI/projekti-kirjeldus.md) · [Kanban tahvel](https://github.com/users/VanWolfing/projects/2)
 
-See mall aitab:
-- alustada projekti ühtse struktuuriga;
-- hoida tööfailid ühes kohas;
-- planeerida ülesandeid GitHubi issue'dega;
-- toetada juhendamist ja töö edenemise jälgimist.
+## Kes selle tegid?
 
-## Mis tuleb malliga kaasa?
+Annabel Tsarjov, Kaily Ojavee ja Anu Aljaste.
 
-Selle malli kasutamisel luuakse uus repositoorium sama põhistruktuuriga.
+Taustauuring, persoonad, stsenaariumid, skeem ja prototüüp valmisid TLÜ kursuse „Õpikeskkonnad ja võrgustatud õpe“ (IFI7235.DT, sügis 2026) rühmatööna koos Hedi Kummiga.
 
-Peamised osad on:
-- [`WIKI/`](./WIKI/README.md) – projekti peamised tööfailid ja dokumentatsioon
-- [`juhendid/`](./juhendid/README.md) – juhendid õpilasele, juhendajale ja GitHubi kasutamiseks
-- [`issue template'id`](./.github/ISSUE_TEMPLATE) – ülesannete loomiseks
-- [`discussion template'id`](./.github/DISCUSSION_TEMPLATE) – arutelude loomiseks
-- [`workflows`](./.github/workflows) – automaatsete tegevuste jaoks
+## Mis probleemi see lahendab?
 
-## Alusta siit
+HEV lapse vanem otsib tuge korraga koolist, Rajaleidjast, kohalikust omavalitsusest, perearstilt ja Facebooki gruppidest. Info on laiali ja vanem ei tea, kelle poole pöörduda. Idee sai alguse ühe rühmaliikme enda kogemusest.
 
-1. Vajuta **Use this template** (Kasuta seda malli)
-2. Loo selle põhjal uus repositoorium
-3. Ava fail [`WIKI/projekti-kirjeldus.md`](./WIKI/projekti-kirjeldus.md)
-4. Täida projekti põhiandmed
-5. Tutvu failiga [`WIKI/README.md`](./WIKI/README.md)
-6. Ava sobiv juhend kaustas [`juhendid/`](./juhendid/README.md)
+## Kellele?
 
-## Kiirlingid
+| Roll | Persoona | Mida keskkonnas teeb |
+|---|---|---|
+| Lapsevanem | Merili (algaja), Liina (kogenud) | Otsib infot, õpib, küsib ja jagab kogemust |
+| Spetsialist | Kristiina, HEV-koordinaator | Hindab materjale, jagab neid vanemale, teeb sisuettepanekuid |
+| Sisuhaldur | Tõnis, Rajaleidja nõustaja | Hoiab sisu ajakohasena ja foorumi turvalisena |
 
-### Põhifailid
-- [WIKI avaleht](./WIKI/README.md)
-- [Projekti kirjeldus](./WIKI/projekti-kirjeldus.md)
-- [Persoonad](./WIKI/persoonad.md)
-- [Stsenaariumid](./WIKI/stsenaariumid.md)
-- [Teooria](./WIKI/teooria.md)
-- [Ajakava (üldine)](./WIKI/ajakava-%C3%BCldine.md)
-- [Ajakava (sprindid)](./WIKI/ajakava-sprindid.md)
-- [Planeeritavad issue'd](./WIKI/planeeritavad-issued.md)
-- [Vahekokkuvõtted](./WIKI/vahekokkuv%C3%B5tted.md)
-- [Retrospektiivid](./WIKI/retrospektiivid.md)
-- [Lõppkokkuvõte](./WIKI/l%C3%B5ppkokkuv%C3%B5te.md)
+## Millest keskkond koosneb?
 
-### Juhendid
-- [Juhend õpilasele](./juhendid/juhend-%C3%B5pilasele.md)
-- [Juhend juhendajale](./juhendid/juhend-juhendajale.md)
-- [Mõisted GitHubis](./juhendid/m%C3%B5isted-githubis.md)
-- [Juhend issue'de kohta](./juhendid/juhend-issuede-kohta.md)
-- [Markdown-juhend](./juhendid/Markdown-juhend.md)
-- [Edasijõudnutele: Wiki ja Discussions](./juhendid/edasij%C3%B5udnutele-wiki-ja-discussions.md)
+- **Avaleht**: avatud ilma kontota, suured valikunupud ja otsing
+- **Teemalehed**: lihtsas keeles info ja kogemuslood, näha on koostaja ja uuendamise kuupäev
+- **Koolitused**: viis umbes 10-minutilist osa, jagatavad lingi või QR-koodiga
+- **Foorum**: teemad vanema teekonna etappide kaupa, kirjutada saab varjunimega
+- **Minu kaust**: koolituste edenemine, salvestatud lehed, märkmed ja ümarlaua kokkuvõte
+- **Navigeerimisabiline**: juhatab sobiva leheni, ise nõu ei anna
+- **Sisuhaldus**: aeguvad lehed, sisuettepanekud ja modereerimine
 
-## WIKI kaust
+Sisu on jaotatud nelja etappi: alles alguses, kool ja tugimeetmed, kodu ja igapäevaelu, üleminek järgmisele haridusastmele.
 
-Kaust [`WIKI/`](./WIKI/README.md) sisaldab projekti peamisi tööfaile.
+## Projekti failid
 
-Soovituslik tööjärjekord on:
-1. [projekti-kirjeldus.md](./WIKI/projekti-kirjeldus.md)
-2. [persoonad.md](./WIKI/persoonad.md)
-3. [stsenaariumid.md](./WIKI/stsenaariumid.md)
-4. [teooria.md](./WIKI/teooria.md)
-5. [ajakava-üldine.md](./WIKI/ajakava-%C3%BCldine.md)
-6. [ajakava-sprindid.md](./WIKI/ajakava-sprindid.md)
-7. [planeeritavad-issued.md](./WIKI/planeeritavad-issued.md)
-8. [vahekokkuvõtted.md](./WIKI/vahekokkuv%C3%B5tted.md)
-9. [retrospektiivid.md](./WIKI/retrospektiivid.md)
-10. [lõppkokkuvõte.md](./WIKI/l%C3%B5ppkokkuv%C3%B5te.md)
+| Fail | Mida sealt leiab |
+|---|---|
+| [Projekti kirjeldus](WIKI/projekti-kirjeldus.md) | Idee, probleem, eesmärk, riskid |
+| [Teooria](WIKI/teooria.md) | Mõisted, taust ja allikad |
+| [Persoonad](WIKI/persoonad.md) | Kasutajad, kellele keskkond on mõeldud |
+| [Stsenaariumid](WIKI/stsenaariumid.md) | Lood sellest, kuidas keskkonda kasutatakse |
+| [Ajakava (üldine)](WIKI/ajakava-üldine.md) | Etapid |
+| [Ajakava (sprindid)](WIKI/ajakava-sprindid.md) | Tööperioodid ja nende ülesanded |
+| [Planeeritavad issue'd](WIKI/planeeritavad-issued.md) | Tööülesanded |
+| [Vahekokkuvõtted](WIKI/vahekokkuvõtted.md) | Mis igas sprindis valmis sai |
+| [Retrospektiivid](WIKI/retrospektiivid.md) | Tagasivaade koostööle |
+| [Lõppkokkuvõte](WIKI/lõppkokkuvõte.md) | Tulemus ja õpitu |
 
-## Juhendid
+GitHubi kasutamise juhendid on kaustas [juhendid](juhendid/).
 
-Kaust [`juhendid/`](./juhendid/README.md) aitab kasutada malli erinevates rollides.
+## Hea teada
 
-- Õpilane saab alustada failist [juhend-õpilasele.md](./juhendid/juhend-%C3%B5pilasele.md)
-- Juhendaja saab alustada failist [juhend-juhendajale.md](./juhendid/juhend-juhendajale.md)
-- GitHubi põhimõistete jaoks on fail [mõisted-githubis.md](./juhendid/m%C3%B5isted-githubis.md)
-- Issue'de kasutamiseks on fail [juhend-issuede-kohta.md](./juhendid/juhend-issuede-kohta.md)
+Prototüübis on kõik nimed, kontod ja postitused näidisandmed. Teemalehtede tekstid on suures osas näidistekstid, mida eripedagoog ei ole veel üle vaadanud.
 
-## Issue'd
-
-Selles mallis kasutatakse GitHubi issue'sid tööülesannete, küsimuste, probleemide ja ideede kirjapanekuks.
-
-Soovitus:
-- alusta tavalistest ehk põhi-issue'dest (peamised ülesanded);
-- jaga suur töö vajadusel mitmeks eraldi issue'ks (ülesandeks);
-- kasuta faili [`WIKI/planeeritavad-issued.md`](./WIKI/planeeritavad-issued.md), et ülesanded enne läbi mõelda;
-- loe juhendit [`juhendid/juhend-issuede-kohta.md`](./juhendid/juhend-issuede-kohta.md)
-
-## Mis tuleb vajadusel eraldi seadistada?
-
-Mõned GitHubi töövahendid ei pruugi olla uues repositooriumis kohe kasutusvalmis ja need tuleb vajadusel üle vaadata.
-
-Näiteks:
-- **Projects** (projektid) – projektitahvel tuleb vajadusel eraldi luua või seadistada
-- **Discussions** (vestlused) – võib kasutada küsimuste ja ideede jaoks
-- **GitHub Wiki**  – ei ole selle malli põhivoo osa, vaid lisavõimalus edasijõudnutele
-
-## Automaatne algseadistus
-
-Repositooriumis on olemas GitHub Actionsi töövood, mida saab kasutada projekti käivitamise toetamiseks.
-
-Kui kasutate alguse issue'de loomise töövoogu:
-1. ava mallist loodud uus repositoorium
-2. mine vaatesse **Actions**
-3. vali sobiv töövoog
-4. käivita see vajadusel käsitsi
-
-## Tähtis
-
-- Selle malli põhifookus on repo sees olev **WIKI** kaust.
-- `WIKI` kaust ei ole sama asi mis GitHubi eraldi **Wiki** funktsioon.
-- Kõiki faile ei pea täitma korraga.
-- Failid on mallid, mida võib projekti järgi kohandada.
+**Tehisaru kasutamine:** prototüübi läbitestimisel, analüüsi mustandi koostamisel ja selle README koostamisel kasutasime Claude'i (Anthropic).
