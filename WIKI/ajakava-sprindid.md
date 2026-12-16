@@ -9,8 +9,8 @@ Projekt on jaotatud neljaks tööperioodiks ehk sprindiks. Iga sprint keskendub 
 | 3. Arendame ja testime | Töötav lahendus, abiline, testid, tagasiside | teie lugu on lahenduses algusest lõpuni läbitav |
 | 4. Viimistleme ja kaitseme | Parandused, uurimistöö tekst, kaitsmine | töö on esitatud ja kaitstud |
  
-Sprintide kohta saate lugeda [Digiloovtöö õpikust](https://web.htk.tlu.ee/informaatika/digiloovtoo/chapter/sprindi-moiste-ja-selle-koht-digiloovtoos/) ja [õpilase juhendist](../juhendid/juhend-õpilasele.md).
- 
+Sprintide kohta saate lugeda [õpilase juhendist](../juhendid/juhend-õpilasele.md) ja arenduse etappide kohta [DigiTaru õpikust](https://web.htk.tlu.ee/digitaru/tarkvara2/chapter/tarkvaraarenduse-etapid/).
+
 ## Kuidas seda faili kasutada?
  
 - Pange kirja sprindi algus ja lõpp oma kooli ajakava järgi.
