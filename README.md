@@ -98,8 +98,9 @@ Hindamiseeskirja annab teile juhendaja enne alustamist. Vaadake see meeskonnaga 
  
 ## Abimaterjalid
  
-- [Digiloovtöö õppematerjal](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/)
-- [Mõisted GitHubis](juhendid/mõisted-githubis.md)
+- [DigiTaru õpik: kasutajakeskne disain ja prototüüpimine](https://web.htk.tlu.ee/digitaru/disain/)
+- [DigiTaru õpik: tarkvaraarendus](https://web.htk.tlu.ee/digitaru/tarkvara2/)
+- [DigiTaru õpik: digiteenused](https://web.htk.tlu.ee/digitaru/digiteenused/)
 - [Juhend ülesannete (issue'de) loomiseks](juhendid/juhend-issuede-kohta.md)
 - [Markdowni juhend](juhendid/Markdown-juhend.md)
  
