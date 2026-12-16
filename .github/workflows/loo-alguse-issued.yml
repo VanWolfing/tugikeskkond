@@ -27,127 +27,131 @@ jobs:
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Moodustage 4–6-liikmeline meeskond ja jagage rollid.
+          Saage meeskonnaga kokku ja leppige kokku, kes mille eest vastutab.
 
           ## Miks see on vajalik?
 
-          Nii on igal liikmel selge vastutus ja töö ei jää kellegi taha seisma.
+          Kui kõik teavad oma rolli, ei jää töö kellegi taha seisma ja keegi ei pea kõike üksi tegema.
 
           ## Tegevused
 
-          - [ ] arutage, mis kellelgi hästi välja tuleb ja mida keegi õppida tahab
-          - [ ] jagage README rollid ja leppige kokku, kus te suhtlete
-          - [ ] täitke rollide tabel failis WIKI/projekti-kirjeldus.md
+          - [ ] rääkige, mida keegi oskab ja mida tahaks õppida
+          - [ ] jagage rollid (nimekiri on README-s)
+          - [ ] leppige kokku, kus te omavahel suhtlete
+          - [ ] kirjutage rollid faili WIKI/projekti-kirjeldus.md
 
           ## Valmiskriteerium
 
-          Iga rolli juures on vastutaja ja suhtluskanal on kokku lepitud.
+          Igal rollil on tegija ja kõik teavad, kust teisi kätte saab.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 1: uurimisküsimus" \
+            --title "Sprint 1: meie küsimus" \
             --label "analüüs" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Sõnastage küsimus, millele teie projekt vastust otsib.
+          Mõelge välja küsimus, millele te oma projektiga vastust otsite.
 
           ## Miks see on vajalik?
 
-          Küsimus annab tööle suuna ja aitab valida, keda intervjueerida.
+          Hea küsimus aitab aru saada, keda intervjueerida ja mida üldse teha.
 
           ## Tegevused
 
-          - [ ] tutvuge näidispersoona ja näidislooga
-          - [ ] pange kirja mitu võimalikku küsimust ja valige neist üks
-          - [ ] küsige juhendajalt tagasisidet
+          - [ ] lugege läbi Merili lugu
+          - [ ] kirjutage igaüks üles vähemalt üks küsimus, mis teil tekkis
+          - [ ] valige koos üks, mis teid päriselt huvitab
+          - [ ] näidake seda juhendajale
 
           ## Valmiskriteerium
 
-          Küsimus on kirjas failis WIKI/projekti-kirjeldus.md ja juhendaja on selle üle vaadanud.
+          Küsimus on kirjas failis WIKI/projekti-kirjeldus.md ja juhendaja on seda näinud.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 1: allikad ja olemasolevad lahendused" \
+            --title "Sprint 1: mis on juba olemas?" \
             --label "analüüs" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Uurige, mis on teema kohta juba olemas.
+          Uurige, kust vanem praegu abi ja infot leiab.
 
           ## Miks see on vajalik?
 
-          Nii ei tee te uuesti seda, mis juba töötab, ja leiate, mis on puudu.
+          Pole mõtet uuesti teha seda, mis juba hästi töötab. Parem on leida, mis on puudu.
 
           ## Tegevused
 
-          - [ ] koguge usaldusväärsed allikad
-          - [ ] võrrelge olemasolevaid lahendusi vanema vaates
-          - [ ] pange kokkuvõte ja viited faili WIKI/teooria.md
+          - [ ] leidke vähemalt kolm veebilehte või teenust, kust vanem võiks abi otsida
+          - [ ] proovige neid kasutada nii, nagu oleksite Merili
+          - [ ] kirjutage üles, mis oli hea ja mis ajas segadusse
+          - [ ] lisage lingid ja allikad faili WIKI/teooria.md
 
           ## Valmiskriteerium
 
-          Failis on allikad, võrdlus ja teie järeldus.
+          Failis on allikad, võrdlus ja teie enda järeldus.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 1: intervjuud" \
+            --title "Sprint 1: räägime päris inimestega" \
             --label "analüüs" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Uurige päris inimestelt, millist abi nad vajavad.
+          Küsige vanematelt, õpetajatelt või teistelt inimestelt, millist abi nad on vajanud.
 
           ## Miks see on vajalik?
 
-          Lahendus peab toetuma vajadustele, mitte teie oletustele.
+          Muidu teete lahenduse selle järgi, mida te ise arvate, mitte selle järgi, mida päriselt vaja on.
 
           ## Tegevused
 
-          - [ ] koostage küsimused ja näidake neid enne juhendajale
-          - [ ] küsige osalejate kirjalik nõusolek
-          - [ ] tehke intervjuud ja kirjutage järeldused ilma nimede ja äratuntavate andmeteta
+          - [ ] mõelge küsimused valmis ja näidake neid enne juhendajale
+          - [ ] küsige igalt inimeselt kirjalik nõusolek
+          - [ ] tehke intervjuud
+          - [ ] kirjutage üles, mida te teada saite, aga jätke nimed ja äratuntavad andmed välja
 
           ## Valmiskriteerium
 
-          Järeldused on kirjas failis WIKI/projekti-kirjeldus.md. Salvestisi ega isikuandmeid repositooriumis ei ole.
+          Tähtsamad järeldused on kirjas failis WIKI/projekti-kirjeldus.md. Salvestisi ega kellegi isiklikke andmeid GitHubis ei ole.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 2: oma persoona ja lugu" \
+            --title "Sprint 2: kelle jaoks me seda teeme?" \
             --label "analüüs" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Looge uurimistulemuste põhjal oma persoona ja stsenaarium.
+          Mõelge välja oma tegelane ja kirjutage lugu sellest, kuidas teie lahendus teda aitab.
 
           ## Miks see on vajalik?
 
-          Nii mõistab kogu meeskond kasutajat ühtemoodi.
+          Siis on kõigil silme ees sama inimene, kelle jaoks te töötate.
 
           ## Tegevused
 
+          - [ ] vaadake üle, mida te intervjuudest teada saite
           - [ ] täitke oma persoona failis WIKI/persoonad.md
-          - [ ] kirjutage lugu faili WIKI/stsenaariumid.md
-          - [ ] märkige, millisest uurimistulemusest persoona vajadused tulenevad
+          - [ ] kirjutage tema lugu faili WIKI/stsenaariumid.md
 
           ## Valmiskriteerium
 
-          Persoona ja lugu on kirjas ning uurimistulemustega seotud.
+          Persoona ja lugu on kirjas ning on näha, et need tulevad teie uurimistööst.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 2: prototüüp" \
+            --title "Sprint 2: esimene visand" \
             --label "arendus" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Joonistage lahendus läbi enne, kui seda ehitama hakkate.
+          Joonistage oma lahendus paberile või ekraanile, enne kui seda ehitama hakkate.
 
           ## Miks see on vajalik?
 
@@ -155,18 +159,19 @@ jobs:
 
           ## Tegevused
 
-          - [ ] visandage igaüks oma variant ja võrrelge neid
-          - [ ] tehke valitud variandist prototüüp
-          - [ ] laske seda proovida kellelgi väljastpoolt meeskonda
+          - [ ] joonistage igaüks oma variant ja võrrelge neid
+          - [ ] tehke parimatest ideedest üks ühine prototüüp
+          - [ ] laske seda proovida kellelgi, kes ei ole teie meeskonnas
+          - [ ] vaadake, kus ta segadusse läheb, ja kirjutage see üles
 
           ## Valmiskriteerium
 
-          Prototüüp on proovitud ja tähelepanekud on kirjas.
+          Keegi väljastpoolt meeskonda on prototüüpi proovinud ja teil on kirjas, mida muuta.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 2: tehnilised valikud" \
+            --title "Sprint 2: millega me selle teeme?" \
             --label "analüüs" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
@@ -175,89 +180,90 @@ jobs:
 
           ## Miks see on vajalik?
 
-          Valik peab sobima nii lahenduse kui ka teie oskustega.
+          Parem lihtne ja valmis kui keeruline ja poolik. Valige see, millega te päriselt hakkama saate.
 
           ## Tegevused
 
           - [ ] võrrelge vähemalt kahte võimalust
-          - [ ] proovige valitud vahendiga teha midagi väikest
-          - [ ] põhjendage valikut failis WIKI/projekti-kirjeldus.md
+          - [ ] tehke valitud vahendiga midagi väikest, et näha, kas see teile sobib
+          - [ ] kirjutage faili WIKI/projekti-kirjeldus.md, miks te selle valisite
 
           ## Valmiskriteerium
 
-          Valik on põhjendatud ja esimene proov töötab.
+          Valik on tehtud, põhjus on kirjas ja esimene proov töötab.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 3: esimene töötav versioon" \
+            --title "Sprint 3: esimene asi, mis töötab" \
             --label "arendus" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Ehitage kõige lihtsam versioon, milles abiline juhatab kasutaja ühe vastuseni.
+          Tehke valmis kõige lihtsam versioon: kasutaja vastab ühele küsimusele ja saab ühe sobiva vastuse.
 
           ## Miks see on vajalik?
 
-          Väikest töötavat versiooni on lihtsam edasi arendada kui suurt poolikut.
+          Kui väike asi töötab, on sinna lihtne juurde ehitada.
 
           ## Tegevused
 
-          - [ ] joonistage abilise küsimused ja vastused skeemina
-          - [ ] programmeerige üks tee algusest lõpuni
-          - [ ] jagage ülejäänud arendus ise väiksemateks issue'deks
+          - [ ] joonistage skeem: mida abiline küsib ja kuhu iga vastus viib
+          - [ ] programmeerige üks tee algusest lõpuni valmis
+          - [ ] mõelge ise välja järgmised ülesanded ja tehke neist uued issue'd
 
           ## Valmiskriteerium
 
-          Üks tee abilises on algusest lõpuni läbitav.
+          Üks tee töötab algusest lõpuni ja järgmised ülesanded on tahvlil.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 3: testimine" \
+            --title "Sprint 3: laseme teistel proovida" \
             --label "testimine" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Kontrollige lahendust ise ja laske seda proovida vähemalt viiel kasutajal.
+          Proovige lahendus ise läbi ja andke see siis vähemalt viiele inimesele proovida.
 
           ## Miks see on vajalik?
 
-          Testimine näitab vigu ja kohti, kus kasutaja takerdub.
+          Ise ei märka vigu, sest te juba teate, kuhu vajutada.
 
           ## Tegevused
 
-          - [ ] kirjutage testjuhtumid oma loo põhjal
-          - [ ] koguge tagasiside ilma isikuandmeteta
-          - [ ] otsustage, mida te muudate ja miks
+          - [ ] mängige oma tegelase lugu lahenduses algusest lõpuni läbi
+          - [ ] paluge viiel inimesel sama teha ja ärge neid aidake
+          - [ ] kirjutage üles, kus nad hätta jäid, aga ilma nimedeta
+          - [ ] otsustage koos, mida te muudate ja mida mitte
 
           ## Valmiskriteerium
 
-          Testide tulemused, tagasiside ja otsused on kirjas.
+          Kirjas on, mis töötas, mis ei töötanud ja mida te selle peale ette võtsite.
           EOF
           )"
 
           gh issue create --repo "$REPO" \
-            --title "Sprint 4: viimistlemine ja kaitsmine" \
+            --title "Sprint 4: lõpetame ja kaitseme" \
             --label "dokumentatsioon" \
             --body "$(cat <<'EOF'
           ## Kirjeldus
 
-          Parandage olulisemad vead, lõpetage uurimistöö tekst ja valmistuge kaitsmiseks.
+          Parandage tähtsamad vead, kirjutage uurimistöö lõpuni ja harjutage kaitsmist.
 
           ## Miks see on vajalik?
 
-          Kaitsmisel näitate, mida te teada saite, mida lõite ja mida õppisite.
+          Nüüd saate näidata, mida te teada saite, mida tegite ja mida õppisite.
 
           ## Tegevused
 
-          - [ ] parandage testimisel leitud olulisemad vead
-          - [ ] lõpetage uurimistöö tekst ja kasutusjuhend
-          - [ ] kirjutage igaüks oma panusest ja tehisaru kasutamisest
-          - [ ] harjutage kaitsmist koos
+          - [ ] parandage kolm kõige tähtsamat viga
+          - [ ] kirjutage uurimistöö tekst ja lühike kasutusjuhend valmis
+          - [ ] kirjutage igaüks, mida te ise tegite ja milleks tehisaru kasutasite
+          - [ ] harjutage kaitsmist koos, nii et igaüks räägib
 
           ## Valmiskriteerium
 
-          Töö on esitatud ja iga liige oskab oma osa selgitada.
+          Töö on esitatud ja igaüks oskab oma osa selgitada.
           EOF
           )"
