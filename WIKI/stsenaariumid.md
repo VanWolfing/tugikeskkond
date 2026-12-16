@@ -1,36 +1,41 @@
 # Stsenaariumid
 
-Pärast persoonade loomist tehakse kasutamise stsenaariumid.md ehk jutustused või lood, mis kirjeldavad kuidas kasutajad seda toodet või teenust kasutavad. Täpsemalt seda, kuidas kasutaja käitub, mõtleb ja tunneb. Stsenaariumis ei kirjeldata kasutajaliidese üksikasju või kujundust.
+Stsenaarium on lugu sellest, kuidas persoona teie lahendust kasutab: mida ta teeb, mõtleb ja tunneb. Stsenaariumis ei kirjeldata kasutajaliidese üksikasju ega kujundust.
 
-**Stsenaarium peaks vastama küsimustele:**
+**Stsenaarium vastab küsimustele:**
 
-- kes seda toodet või teenust kasutab
-- mida ta teha tahab
-- mis on selle tegevuse sammud
-- mis olukorras kasutaja on
-- miks see on talle oluline
-- milline tulemus peaks sündima
-- mis juhtub lõpuks
+- Kes toodet või teenust kasutab?
+- Millises olukorras ta on?
+- Mida ta teha tahab ja miks see on talle oluline?
+- Mis on tegevuse sammud?
+- Milline tulemus peaks sündima?
+- Mis juhtub lõpuks?
 
-## Stsenaarium 1
+**NB! Esimene stsenaarium on näidis. Järgmised kirjutate ise oma uurimistulemuste põhjal.**
+
+## Stsenaarium 1: näidis
 
 ### Pealkiri
-Mari kontrollib oma järgmisi ülesandeid
+Merili teisipäeva õhtu
 
 ### Kes seda teeb?
-Mari, 8. klassi õpilane
+Merili Saar, 3. klassi poisi ema (vaadake ka faili [persoonad.md](./persoonad.md))
 
 ### Mida ta tahab teha?
-Ta tahab näha, millised ülesanded on tema grupil teha ja mille eest tema vastutab.
+Ta tahab aru saada, mida tähendab, et poja kirjutamine jääb eakaaslastest maha, ja kelle poole pöörduda.
 
 ### Kuidas see toimub?
-1. Mari avab projekti repositooriumi.
-2. Ta vaatab juhiseid ja ülesandeid.
-3. Ta leiab enda tööülesande.
-4. Ta saab aru, mida peab järgmisena tegema.
+1. Kell on pool kümme õhtul. Kodutöö lõppes jälle pisaratega.
+2. Merili avab telefonist lingi, mille õpetaja talle saatis.
+3. Ta vastab paarile lihtsale küsimusele oma olukorra kohta.
+4. Ta loeb lihtsas keeles selgitust ja näeb, kust info pärit on.
+5. Ta saab teada, kelle poole järgmisena pöörduda ja mida kohtumisel küsida.
 
 ### Mis on tulemus?
-Mari teab, mis on tema järgmine ülesanne ja saab tööga edasi minna.
+Merili teab järgmist sammu ja tunneb, et ta ei ole oma murega üksi.
+
+### Mõelge edasi
+Mis võib selles loos valesti minna? Mida peaks lahendus siis tegema?
 
 ---
 
