@@ -1,4 +1,4 @@
-# Abiks vanemale: uurige ja looge digilahendus
+# Abiks lapsevanemale: uurige ja looge digilahendus
  
 DigiTaru projekt 11. klassile · meeskond 4–6 õpilast · 4 sprinti · informaatika, eesti keel ja perekonnaõpetus
  
