@@ -1,68 +1,86 @@
-# Abiks vanemale: loo digitaalne tugikeskkond
+# Abiks vanemale: uurige ja looge digilahendus
  
-Digiloovtöö 8. klassile · rühm 3–4 õpilast · 4 sprinti · informaatika, eesti keel ja inimeseõpetus
+DigiTaru projekt 11. klassile · meeskond 4–6 õpilast · 4 sprinti · informaatika, eesti keel ja perekonnaõpetus
  
 ## Millest see projekt räägib?
  
-Kujuta ette, et õpetaja ütleb vanemale: „Sinu lapsel on kirjutamisega raskusi.“ Vanem läheb koju ja hakkab õhtul telefonist otsima, mida see tähendab. Info on igal pool laiali, keeruliselt kirjutatud ja ta ei tea, mida uskuda.
+Õpetaja ütleb vanemale: „Sinu lapsel on kirjutamisega raskusi.“ Õhtul istub vanem telefoniga köögis ja otsib, mida see tähendab. Info on laiali kooli, Rajaleidja, kohaliku omavalitsuse, perearsti ja sotsiaalmeedia vahel. Ta ei tea, kust alustada ja mida uskuda.
  
-**Teie ülesanne on luua prototüüp veebilehest või rakendusest, mis aitab sellist vanemat.**
+**Teie ülesanne on uurida, millist abi vanem tegelikult vajab, ning luua selle põhjal töötav digilahendus.**
  
-Meie anname teile stardipaketi: probleemi, ühe näidiskasutaja, ühe näidisloo ja ajakava. Kõik ülejäänu otsustate teie.
+See on stardipakett. Probleem, näidispersoona, näidislugu ja töökorraldus on antud. Uurimisküsimuse, lahenduse ja tehnoloogia valite teie.
  
 ## Mida te ise otsustate?
  
-- Keda te täpsemalt aitate ja millise murega?
-- Kas teete veebilehe, rakenduse, juturoboti või midagi muud?
-- Millised osad teie lahenduses on ja milline see välja näeb?
-- Kuidas te omavahel töö ära jagate?
+- Millisele kitsamale küsimusele te vastust otsite?
+- Kas aitate vanemat, vanavanemat, õpetajat või kedagi teist selles loos?
+- Milline on teie lahendus: veebirakendus, juturobot, otsija, midagi muud?
+- Millise keele ja vahenditega te selle teete?
+- Kes on meeskonnas kes?
  
 ## Mis peab lõpuks valmis olema?
  
-1. Prototüüp, mida saab klikkida ja näidata.
-2. Vähemalt kolm lihtsas keeles teksti, mille allikad on kirjas.
-3. Vähemalt kolme inimese tagasiside ja see, mida te selle põhjal muutsite.
-4. Täidetud WIKI kaust ja korras Kanban tahvel.
-5. Kaitsmine: 5 minutit esitlust ja küsimused.
+1. **Uurimus:** uurimisküsimus, meetod, tulemused ja järeldused.
+2. **Töötav lahendus,** mille kood on selles repositooriumis.
+3. **Abiline** ehk programmeeritud osa, mis juhatab kasutaja tema vastuste põhjal sobiva info juurde.
+4. **Testimine:** testjuhtumid ja vähemalt viie kasutaja tagasiside koos sellega, mida te muutsite.
+5. **Dokumentatsioon:** täidetud WIKI, kasutusjuhend ja korras Kanban tahvel.
+6. **Kaitsmine:** esitlus, lahenduse näitamine ja vastused küsimustele.
+ 
+Uurimistöö vormistusnõuded ja tähtajad tulevad teie kooli juhendist.
  
 ## Kust alustada?
  
-1. Lugege läbi [projekti kirjeldus](WIKI/projekti-kirjeldus.md) ja [õpitulemused](WIKI/õpitulemused.md).
-2. Vaadake, kes on [Merili](WIKI/persoonad.md) ja mis temaga [teisipäeva õhtul juhtub](WIKI/stsenaariumid.md).
+1. Lugege [projekti kirjeldust](WIKI/projekti-kirjeldus.md) ja [õpitulemusi](WIKI/õpitulemused.md).
+2. Tutvuge [Meriliga](WIKI/persoonad.md) ja tema [teisipäeva õhtuga](WIKI/stsenaariumid.md).
 3. Leppige kokku rollid.
-4. Avage [Kanban tahvel](https://github.com/users/VanWolfing/projects/2) ja valige esimesed ülesanded.
-5. Alustage [1. sprindi juhendist](juhendid/sprint-1.md).
+4. Avage [Kanban tahvel](https://github.com/users/VanWolfing/projects/2).
+5. Alustage [1. sprindist](juhendid/sprint-1.md).
  
-## Ajakava
+## Rollid
  
-| Sprint | Mida teete | Juhend |
+Igal rollil on üks vastutaja, aga tööd teete koos. Väiksemas meeskonnas võib ühel inimesel olla kaks rolli.
+ 
+| Roll | Mille eest vastutab? |
+|---|---|
+| Projektijuht | Ajakava, tahvel, kokkulepped, riskid |
+| Analüütik | Uurimisküsimus, intervjuud, andmete kokkuvõte |
+| Disainer | Kasutaja teekond, prototüüp, ligipääsetavus |
+| Programmeerija | Koodi ülesehitus, abiline, versioonihaldus |
+| Testija | Testjuhtumid, kasutajatestid, vigade nimekiri |
+| Sisutoimetaja | Lihtsas keeles tekstid, allikad, viitamine |
+ 
+## Sprindid
+ 
+| Sprint | Mida teete? | Juhend |
 |---|---|---|
-| 1. Uurime | Tutvute teemaga, otsite allikaid, valite oma fookuse | [Sprint 1](juhendid/sprint-1.md) |
-| 2. Kavandame | Loote oma persoona ja loo, joonistate lahenduse paberile | [Sprint 2](juhendid/sprint-2.md) |
-| 3. Loome ja katsetame | Teete klikitava prototüübi ja küsite tagasisidet | [Sprint 3](juhendid/sprint-3.md) |
-| 4. Viimistleme ja kaitseme | Parandate, teete kokkuvõtte ja kaitsete töö | [Sprint 4](juhendid/sprint-4.md) |
+| 1. Uurime | Uurimisküsimus, allikad, olemasolevad lahendused, intervjuud | [Sprint 1](juhendid/sprint-1.md) |
+| 2. Kavandame | Järeldused, persoona, lugu, prototüüp, tehnilised valikud | [Sprint 2](juhendid/sprint-2.md) |
+| 3. Arendame ja testime | Töötav lahendus, abiline, testid, tagasiside | [Sprint 3](juhendid/sprint-3.md) |
+| 4. Viimistleme ja kaitseme | Parandused, uurimistöö tekst, kaitsmine | [Sprint 4](juhendid/sprint-4.md) |
  
-Kuupäevad on failis [ajakava-sprindid.md](WIKI/ajakava-sprindid.md).
+Näidisajakava on failis [ajakava-sprindid.md](WIKI/ajakava-sprindid.md).
  
-## Reeglid, mis kehtivad kogu projekti ajal
+## Reeglid
  
-- **Ära kirjuta päris inimestest.** Klassikaaslaste, õpetajate ja pereliikmete nimed ning raskused siia ei kuulu. See repositoorium on avalik.
-- **Ära pane diagnoose.** Teie lahendus aitab infot leida, aga ei asenda spetsialisti.
-- **Kontrolli allikaid.** Iga väite juures peab olema kirjas, kust see pärit on.
-- **Tehisaru** tohib kasutada [kokkulepitud reeglite](juhendid/tehisaru-reeglid.md) järgi.
+- **See repositoorium on avalik.** Intervjueeritavate nimed, kontaktid, salvestised ja terviseandmed siia ei kuulu. Vaadake [uurimiseetika juhendit](juhendid/uurimiseetika.md).
+- **Lahendus ei pane diagnoose** ega asenda spetsialisti. See juhatab usaldusväärse info ja abi juurde.
+- **Iga väite taga on allikas.**
+- **Lahendus ei kogu kasutaja isikuandmeid.**
+- **Tehisaru** kasutate [kokkulepitud reeglite](juhendid/tehisaru-reeglid.md) järgi. Koodi, mida te selgitada ei oska, te ei esita.
  
-Kui teema puudutab sind ennast või su peret, võid sellest rääkida inimeseõpetuse õpetajaga. Projektis ei pea sa seda kellelegi ütlema.
+Kui teema puudutab sind ennast või su peret, ei pea sa seda kellelegi ütlema. Kui tahad rääkida, pöördu julgelt õpetaja või koolipsühholoogi poole.
  
-## Kuidas teid hinnatakse?
+## Hindamine
  
-Saate kolm hinnet: informaatikas, eesti keeles ja inimeseõpetuses. Vaadake [hindamisjuhendit](juhendid/hindamine.md) juba enne alustamist.
+Saate eraldi hinnangu kolmes aines: informaatikas, eesti keeles ja perekonnaõpetuses. Kriteeriumid on [hindamisjuhendis](juhendid/hindamine.md). Vaadake need üle enne alustamist.
  
-## Kui jääte hätta
+## Abimaterjalid
  
-- [Õpilase juhend](juhendid/juhend-õpilasele.md)
+- [Digiloovtöö õppematerjal](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/)
 - [Mõisted GitHubis](juhendid/mõisted-githubis.md)
-- [Kuidas teha issue'd](juhendid/juhend-issuede-kohta.md)
-- Küsige juhendajalt issue all kommentaaris.
+- [Juhend issue'de kohta](juhendid/juhend-issuede-kohta.md)
+- [Markdowni juhend](juhendid/Markdown-juhend.md)
  
 ---
  
