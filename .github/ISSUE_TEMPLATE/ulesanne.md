@@ -1,6 +1,6 @@
 ---
 name: Ülesanne
-about: Loo uus tööülesanne digiloovtöö jaoks
+about: Loo uus tööülesanne DigiTaru projekti jaoks
 title: ''
 labels: ''
 assignees: ''
