@@ -1,28 +1,28 @@
 # Ajakava
 
-Pane siia kirja oma projekti peamised etapid ja nende hinnanguline kestus.  
-Vajadusel muuda tabelit töö käigus.
-
-| Etapp | Mida selles etapis tehakse? | Kestvus |
+| Aeg | Tegevus | Oodatav tulemus |
 |---|---|---|
-| Etapp 1 |  |  |
-| Etapp 2 |  |  |
-| Etapp 3 |  |  |
-| Etapp 4 |  |  |
-| Etapp 5 |  |  |
-| Kokku |  |  |
+| September–oktoober | Jagage rollid, koostage ajakava, sõnastage uurimisküsimus, uurige allikaid ja viige läbi intervjuud. | Kasutaja vajadused ja uurimistulemused on kaardistatud|
+| November–detsember | Looge persoona, stsenaarium ja prototüüp. Tehke tehnilised valikud| Prototüüp on loodud ja esmalt testitud |
+| Jaanuar–märts | Programmeerige lahendus, viige läbi kasutajatestid ja tehke parandused | Töötav ja testitud digilahendus |
+| Aprill | Viimistlege lahendus, vormistage uurimistöö ja dokumentatsioon | Esitamiseks valmis digiloovtöö |
+| Mai | Valmistage ette esitlus, kaitske oma tööd ja analüüsige meeskonna tegevust | Digiloovtöö on kaitstud |
 
 ## Näited võimalikest etappidest
 
-- idee ja planeerimine
-- rollide jagamine
-- analüüs
-- loomine või arendus
-- testimine ja parandused
-- kokkuvõte ja refleksioon
+- Projekti eesmärgi sõnastamine ja planeerimine
+- Meeskonnarollide ja ülesannete jagamine
+- Uurimisküsimuse sõnastamine
+- Infoallikate ja kasutajate vajaduste uurimine
+- Uurimistulemuste analüüsimine
+- Persoona ja kasutusstsenaariumi loomine
+- Digilahenduse kavandamine ja prototüüpimine
+- Digilahenduse arendamine
+- Kasutajatestide läbiviimine ja paranduste tegemine
+- Dokumentatsiooni ja uurimistöö vormistamine
+- Kaitsmiseks valmistumine ja töö kaitsmine
+- Kokkuvõte ja refleksioon
 
 ## Märkused
 
-- Etappide nimed võite ise valida vastavalt oma projektile.
-- Kestvuse võib märkida päevades, nädalates või tundides.
-- Kui plaan töö käigus muutub, uuendage tabelit.
+Kasutage neid etappe oma meeskonna täpsema ajakava koostamisel. Vajadusel jagage etapid väiksemateks ülesanneteks, määrake vastutajad ja tähtajad ning lisage ülesanded Kanbani tahvlile. Kui plaan töö käigus muutub, uuendage ajakava.
