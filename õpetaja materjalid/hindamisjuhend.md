@@ -1,6 +1,6 @@
 # DigiTaru projekti hindamisjuhend
 
-See juhend on mõeldud informaatika, eesti keele ja perekonnaõpetuse õpetajale. Kõik kasutavad samu projekti tõendeid, aga igaüks hindab oma aine ridu. Kuidas hinnangust saab hinne või arvestus, otsustab kool. Enne projekti algust käige kriteeriumid õpilastega koos läbi.
+See juhend on mõeldud informaatika, eesti keele ja perekonnaõpetuse õpetajale. Enne projekti algust käige kriteeriumid õpilastega koos läbi.
 
 ## 1. Hindamise üldpõhimõtted
 
